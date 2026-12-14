@@ -1,0 +1,36 @@
+# Compiled executables
+*.exe
+*.out
+*.app
+
+# Object files
+*.o
+*.obj
+
+# Libraries
+*.a
+*.lib
+*.so
+*.dll
+
+# Debug files
+*.dSYM/
+*.pdb
+
+# VS Code
+.vscode/
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+
+# Build folders
+build/
+bin/
+Debug/
+Release/
+
+# Temporary files
+*.tmp
+*.log
